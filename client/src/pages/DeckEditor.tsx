@@ -39,6 +39,7 @@ export default function DeckEditor() {
   const handleCreateSlide = () => {
     if (!deck) return;
     createSlide.mutate({
+      deckId: deck.id,
       title: "New Slide",
       content: "Add your content here...",
       type: "generic",
