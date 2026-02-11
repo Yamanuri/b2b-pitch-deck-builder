@@ -1,40 +1,86 @@
-# PitchFlow: B2B Pitch Deck Creator
+# 🚀 B2B Pitch Deck Builder
 
-A professional tool built to help you create, manage, and present B2B pitch presentations for mid-size companies.
+A full-stack web application that enables users to create structured, professional pitch decks tailored for B2B startups and enterprise presentations.
 
-## Features
-- **Dashboard**: View and manage all your pitch decks.
-- **Structured Editor**: Add slides using B2B-specific templates (Problem, Solution, Value Prop, Testimonials).
-- **Presentation Mode**: A distraction-free, full-screen view designed for live presentations and video recording.
-- **Keyboard Navigation**: Use Arrow Keys or Space to navigate slides in presentation mode.
+This application simplifies investor pitching by providing guided slide templates, real-time editing, and a distraction-free presentation mode.
 
-## How to Execute the Project
+---
 
-### 1. Start the Application
-The application is already running in your Replit workspace. If you need to start it manually:
+## ✨ Features
+
+### 📂 Deck Management
+- Create, rename, and delete pitch decks
+- Dashboard view with deck metadata (theme, created date)
+- Manage multiple decks easily
+
+### 🧩 Structured Slide Templates
+Pre-built slide types:
+- Intro / Title
+- Problem
+- Solution
+- Business Value
+- Testimonials
+- Generic Content
+
+Each slide supports:
+- Custom headline
+- Rich body content
+- Optional image URL
+- Flexible layout options
+
+### ✏️ Real-Time Editing
+- Live slide preview while editing
+- Update headline, content, and layout instantly
+- Reorder slides dynamically
+- Delete slides with confirmation
+
+### 🎬 Presentation Mode
+- Full-screen presentation view
+- Keyboard navigation (Arrow keys / Space)
+- Smooth slide transitions
+- Progress indicator
+
+### 🏗 Type-Safe Full-Stack Architecture
+- Shared TypeScript schemas between client and server
+- Clean REST API structure
+- Strong typing across frontend and backend
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Radix UI Components
+- React Query (@tanstack/react-query)
+
+### Backend
+- Node.js
+- Express
+- TypeScript
+
+### Data Layer
+- In-memory storage (easily extendable to PostgreSQL using Drizzle ORM)
+
+### Tooling
+- Vite (frontend build)
+- esbuild (backend build)
+- tsx (development runtime)
+
+---
+
+## ⚙️ Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm
+
+### Installation
+
 ```bash
-npm run dev
-```
-Wait for the "Start application" workflow to show a green status.
+npm install
 
-### 2. Access the App
-Click the **Web View** tab or the "Open in new tab" icon in Replit to see the interface.
-
-## Step-by-Step Guide: What to do
-
-### Example Scenario: Creating a CRM Pitch
-1. **Create Deck**: Click "New Deck" and enter "SmartCRM for Mid-Size Firms".
-2. **Add Intro Slide**: Title: "SmartCRM", Presenter: "Your Name".
-3. **Add Problem Slide**: Describe the pain points (e.g., "Disconnected sales data", "Lost leads").
-4. **Add Value Prop**: Quantify the benefit (e.g., "Increase sales efficiency by 40%").
-5. **Add Testimony**: Add a success story from a fictional client.
-6. **Present & Record**:
-   - Click the **"Present"** button on your deck.
-   - Use a screen recorder (like Loom or Zoom).
-   - Turn your camera on.
-   - Go through your slides while explaining your business value.
-
-## Project Structure
-- `shared/schema.ts`: Database models for Decks and Slides.
-- `server/routes.ts`: API endpoints and sample data seeding.
-- `client/src/pages/`: Frontend pages (Home, Editor, Presentation).
+http://localhost:5000
