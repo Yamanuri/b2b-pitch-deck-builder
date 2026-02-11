@@ -83,4 +83,3 @@ Each slide supports:
 ```bash
 npm install
 
-http://localhost:5000
